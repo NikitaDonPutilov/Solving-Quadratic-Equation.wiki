@@ -11,7 +11,7 @@
 
 # Goals
 
-Мои цели в проекте «Passport Registration System»:
+Мои цели в проекте «Solving Quadratic Equation»:
 
 * Получить опыт работы в команде
 * Получить опыт взаимодействия с системой контроля версий Git
